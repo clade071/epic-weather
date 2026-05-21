@@ -165,9 +165,9 @@ export function CyclingForecastApp() {
   return (
     <div className="mx-auto flex w-full max-w-5xl flex-col gap-8 px-4 py-8 sm:px-6">
       <header className="space-y-2">
-        <h1 className="text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl dark:text-zinc-50">
-          Cycling route weather
-        </h1>
+        <h2 className="text-2xl font-bold tracking-tight text-zinc-900 sm:text-3xl dark:text-zinc-50">
+          Plan your ride with route weather
+        </h2>
         <p className="max-w-2xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
           Upload a GPX track, set when you leave and your average speed. The app samples about
           every 10 km along the route, estimates arrival time at each point, and pulls hourly
